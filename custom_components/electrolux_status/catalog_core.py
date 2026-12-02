@@ -675,7 +675,7 @@ CATALOG_BASE: dict[str, ElectroluxDevice] = {
     ),
     "targetMicrowavePower": ElectroluxDevice(
         capability_info={"access": "read", "type": "number"},
-        device_class=SensorDeviceClass.ENERGY,
+        device_class=SensorDeviceClass.POWER,
         unit=UnitOfPower.WATT,
         entity_category=None,
         entity_icon="mdi:microwave",
