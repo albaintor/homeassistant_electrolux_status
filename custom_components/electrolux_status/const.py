@@ -39,6 +39,9 @@ STATIC_ATTRIBUTES = [
     "connectivityState",
     "networkInterface/linkQualityIndicator",
     "applianceMode",
+    # Air conditioners (e.g. YI12F) report the room temperature in their state
+    # without listing it in their capabilities.
+    "ambientTemperatureC",
 ]
 
 # Icon mappings for default executeCommands
